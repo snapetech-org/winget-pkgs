@@ -6,18 +6,18 @@ PackageVersion: master
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: katomic
-ReleaseDate: 2026-11-17
+ReleaseDate: 2026-12-03
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/katomic/master/windows/katomic-master-981-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 2A79A755E23240FEC978EFCED73F7D205A526A6406F0CBC9C60CE215571AA60A
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/katomic/master/windows/katomic-master-1002-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: FA9031CE2BC74C7D87BBE96712F93CCA03E19540E590A1C966B7FFA65372B061
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/katomic/master/windows/katomic-master-981-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 2A79A755E23240FEC978EFCED73F7D205A526A6406F0CBC9C60CE215571AA60A
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/katomic/master/windows/katomic-master-1002-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: FA9031CE2BC74C7D87BBE96712F93CCA03E19540E590A1C966B7FFA65372B061
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer

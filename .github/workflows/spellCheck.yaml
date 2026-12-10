@@ -99,6 +99,7 @@ jobs:
     runs-on: ${{ fromJSON(format('{{"group":"ng-shared-main-jit","labels":["self-hosted","linux","x64","ng-shared-main-winget-pkgs","ng-main-run-{0}","gha-{0}-comment-push"]}}', github.run_id)) }}
     needs: spelling
     permissions:
+      actions: read
       contents: write
     if: >-
       (
@@ -119,9 +120,8 @@ jobs:
     - name: comment
       uses: check-spelling/check-spelling@cfb6f7e75bbfc89c71eaa30366d0c166f1bd9c8c # v0.0.26
       with:
-        checkout: true
-        spell_check_this: check-spelling/spell-check-this@prerelease
-        task: ${{ needs.spelling.outputs.followup }}
+        checkout: false
+        task: comment
 
   comment-pr:
     name: Report (PR)
@@ -129,6 +129,7 @@ jobs:
     runs-on: ${{ fromJSON(format('{{"group":"ng-shared-main-jit","labels":["self-hosted","linux","x64","ng-shared-main-winget-pkgs","ng-main-run-{0}","gha-{0}-comment-pr"]}}', github.run_id)) }}
     needs: spelling
     permissions:
+      actions: read
       pull-requests: write
     if: >-
       (
@@ -149,6 +150,5 @@ jobs:
     - name: comment
       uses: check-spelling/check-spelling@cfb6f7e75bbfc89c71eaa30366d0c166f1bd9c8c # v0.0.26
       with:
-        checkout: true
-        spell_check_this: check-spelling/spell-check-this@prerelease
-        task: ${{ needs.spelling.outputs.followup }}
+        checkout: false
+        task: comment
